@@ -1,0 +1,9 @@
+# Ignore everything in this folder by default unless explicitly allowlisted
+*
+
+# Tracked project files
+!.gitignore
+!README.MD
+!progress.md
+!reason.md
+!refusal_direction.py
