@@ -3,7 +3,7 @@
 
 # Tracked project files
 !.gitignore
-!README.MD
+!README.md
 !progress.md
 !reason.md
 !refusal_direction.py

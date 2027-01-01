@@ -58,18 +58,6 @@ This project began from a simple, personal goal: after years of searching for a 
 
 ---
 
-## The 5-Layer Engineering & Research Arc
-
-| Layer | Focus | Core Problem Solved |
-| :--- | :--- | :--- |
-| **1. Scratch Architecture** | Hand-rolled Transformer (`RMSNorm`, `SwiGLU`, `RoPE`, `GQA`, `KV Cache`, gradients) | You cannot reliably scale or debug large models if small models remain black boxes. Builds exact tensor/memory intuition. |
-| **2. Inference Optimization (`vLLM`)** | PagedAttention, chunked prefill, AWQ quantization, `p99` scheduler latency | Consumer hardware is constrained by VRAM and memory bandwidth; enables high-throughput local serving on limited compute. |
-| **3. Production API & Serving** | OpenAI-compatible async SSE gateway, disconnect abort, circuit breakers, `/metrics` | Bridges model weights from a notebook into a real-world, deployable service. |
-| **4. Frontier Training & Compression** | Scaling laws, $\mu\text{P}$, QLoRA, DPO alignment, MLA, MoE, Multi-Token Prediction | Provides the fine-tuning, KV-compression, and preference-alignment toolkit for local models. |
-| **5. Alignment & Plugin Core** | **This Repository (`CBT`)** | Replaces brittle keyword-refusal and sycophancy with calibrated safety—plus a modular personal diary adapter. |
-
----
-
 ## Alignment Methodology: Probe → Ablate → Re-Anchor
 
 1. **Contrastive Dataset Construction (`filter_human_laws.py` + `generate_synthetic.py`):**

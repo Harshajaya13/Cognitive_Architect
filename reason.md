@@ -41,4 +41,4 @@ This started as something I needed for myself, and that's still the honest heart
 
 ---
 
-*For the technical roadmap, safety contract, and architecture, see [README.MD](README.MD). For experiment runs and layer results, see [progress.md](progress.md).*
+*For the technical roadmap, safety contract, and architecture, see [README.md](README.md). For experiment runs and layer results, see [progress.md](progress.md).*
